@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">PranaFlow</string>
+
+    <!-- Navigation -->
+    <string name="nav_breathe">Breathe</string>
+    <string name="nav_journeys">Journeys</string>
+    <string name="nav_journal">Journal</string>
+
+    <!-- Header & Greeting -->
+    <string name="brand_subtitle">Anuloma Viloma</string>
+    <string name="streak_days_plural">%1$d day streak</string>
+    <string name="streak_day_single">1 day streak</string>
+    <string name="streak_start_today">Begin today</string>
+
+    <!-- Breathing Phases -->
+    <string name="phase_prepare">Settle In</string>
+    <string name="phase_inhale_left">Inhale Left</string>
+    <string name="phase_hold_left">Hold Still</string>
+    <string name="phase_exhale_right">Exhale Right</string>
+    <string name="phase_inhale_right">Inhale Right</string>
+    <string name="phase_hold_right">Hold Still</string>
+    <string name="phase_exhale_left">Exhale Left</string>
+    <string name="phase_ready">Ready</string>
+
+    <!-- Nostril Guidance -->
+    <string name="cue_prepare">Rest right thumb by right nostril, ring finger by left.</string>
+    <string name="cue_inhale_left">Close right nostril. Draw cool air up the left channel.</string>
+    <string name="cue_hold_internal">Close both nostrils gently. Rest in stillness at the brow.</string>
+    <string name="cue_exhale_right">Release right nostril. Exhale smoothly and evenly.</string>
+    <string name="cue_inhale_right">Keep left closed. Inhale warmth up the right channel.</string>
+    <string name="cue_exhale_left">Release left nostril. Let go slowly and completely.</string>
+    <string name="cue_ready">Vishnu Mudra ready. Choose a rhythm and tap the circle to begin.</string>
+    <string name="tap_to_begin">Tap to begin</string>
+
+    <!-- Timer Controls -->
+    <string name="action_begin">Begin Practice</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_end">End</string>
+    <string name="action_custom_ratio">Custom</string>
+    <string name="round_progress">Round %1$d of %2$d</string>
+    <string name="rounds_label">%1$d rounds</string>
+    <string name="minutes_estimate">~%1$d min</string>
+
+    <!-- Sensory Toggles -->
+    <string name="toggle_chimes">Chimes</string>
+    <string name="toggle_voice">Voice</string>
+    <string name="toggle_haptics">Haptics</string>
+
+    <!-- Custom Ratio Sheet -->
+    <string name="custom_sheet_title">Custom Breath Ratio</string>
+    <string name="custom_name_label">Ratio Name</string>
+    <string name="custom_name_placeholder">e.g., Morning Balance</string>
+    <string name="custom_inhale_label">Inhale (Puraka)</string>
+    <string name="custom_hold_in_label">Internal Hold (Antar Kumbhaka)</string>
+    <string name="custom_exhale_label">Exhale (Rechaka)</string>
+    <string name="custom_hold_out_label">External Hold (Bahya)</string>
+    <string name="custom_rounds_label">Target Rounds</string>
+    <string name="action_save_ratio">Save &amp; Select</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="seconds_suffix">%1$ds</string>
+
+    <!-- Session Complete Sheet -->
+    <string name="complete_title">Practice Complete</string>
+    <string name="complete_subtitle">%1$d rounds of %2$s · %3$s</string>
+    <string name="complete_prompt">How does your mind feel right now?</string>
+    <string name="action_save_session">Save to Journal</string>
+    <string name="action_discard">Skip Saving</string>
+
+    <!-- Journeys -->
+    <string name="journeys_title">Guided Visualizations</string>
+    <string name="journeys_subtitle">Synchronized breath ratios and contemplative imagery to deepen every round.</string>
+    <string name="action_start_journey">Enter Journey</string>
+    <string name="journey_stage_label">Stage %1$d</string>
+    <string name="cd_dawn_banner">Misty mountain dawn landscape</string>
+    <string name="cd_lotus_art">Serene lotus floating on dawn water</string>
+
+    <!-- Journal -->
+    <string name="journal_title">Practice Journal</string>
+    <string name="stat_streak">Day Streak</string>
+    <string name="stat_minutes">Mindful Min</string>
+    <string name="stat_rounds">Total Rounds</string>
+    <string name="journal_recent_heading">Recent Sessions</string>
+    <string name="journal_empty_title">Your Sanctuary Awaits</string>
+    <string name="journal_empty_body">Complete your first Anuloma Viloma session or guided visualization to build your daily rhythm.</string>
+    <string name="action_practice_again">Repeat</string>
+    <string name="cd_delete_session">Delete session entry</string>
+    <string name="cd_delete_preset">Delete custom ratio</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Voice & Audio Settings -->
+    <string name="voice_settings_button">Voice Style</string>
+    <string name="voice_sheet_title">Voice &amp; Pace</string>
+    <string name="voice_sheet_subtitle">Slow down the delivery, soften the tone, or choose a calmer voice installed on your device.</string>
+    <string name="voice_pace_label">Speaking Pace</string>
+    <string name="voice_tone_label">Voice Warmth</string>
+    <string name="voice_phrasing_label">Cue Phrasing</string>
+    <string name="voice_phrasing_soothing">Soothing pauses</string>
+    <string name="voice_phrasing_minimal">Concise cues</string>
+    <string name="voice_list_label">Select Voice</string>
+    <string name="voice_auto_title">Auto (Best Quality)</string>
+    <string name="voice_auto_subtitle">Automatically uses the smoothest calm voice available</string>
+    <string name="action_preview_voice">Test Calm Voice</string>
+    <string name="action_done">Done</string>
+    <string name="voice_system_tip">Want even more natural voices? Open Android TTS Settings to download additional high-quality voices.</string>
+    <string name="action_open_tts_settings">System TTS Settings</string>
+    <string name="cd_preview_voice">Preview voice</string>
+    <string name="cd_voice_settings">Customize voice and pace</string>
+</resources>
